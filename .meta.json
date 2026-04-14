@@ -1,0 +1,22 @@
+{
+  "iri": "1a452a27-316d-490c-b03f-ba0f81ccba9a",
+  "projectIri": "1a452a27-316d-490c-b03f-ba0f81ccba9a",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {
+      "cs": "wqebqw"
+    },
+    "description": {
+      "cs": "bqwebq"
+    }
+  },
+  "metadata": {
+    "creationDate": "2026-04-14T13:59:10.358Z",
+    "modificationDate": "2026-04-14T13:59:36.978Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
